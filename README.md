@@ -1,1 +1,1 @@
-# sturdy-guide
+# study-guide
